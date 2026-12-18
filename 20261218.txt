@@ -1,0 +1,52 @@
+# 央卫高清
+http://101.43.94.248:8111/d/hcy/FiBlM0kQFcDWJwGkj1khFYp8OfjwHBWY1/webview.m3u
+# Web直播
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/WebViewTV.txt
+# 央视直播
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/央视频web.txt
+# 地方直播
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/地方web.txt
+# 虎牙直播
+http://101.43.94.248:1288/huya_tvbox.php
+# 哔哩直播
+http://101.43.94.248:1288/bilibili_tvbox.php
+# 斗鱼直播
+http://101.43.94.248:1288/douyu_tvbox.php
+# YY直播
+http://101.43.94.248:1288/yy_tvbox.php
+# MyTV
+https://php.946985.filegear-sg.me/jackTV.m3u
+# 综合直播
+https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit
+# 各大源合集
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/sese.txt
+# 地方直播
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/interface.txt
+# 乡村电视
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/乡村电视.txt
+# 锋云直播
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/suale.txt
+# 最新电影
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/最新电影.m3u
+# Live「直播」
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/Live.m3u
+# myTV「香港」1
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/playlist.m3u
+# 地方直播2
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/result.m3u
+# 薄荷直播
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/bhmb.m3u
+# 全球直播
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/全球直播.m3u
+# juli
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/h3mb5a.txt
+# 裤佬TV
+https://tv.tmxk.kdns.fr/ex64181y
+# 易发源
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/yiyifafa.txt
+# 俄罗斯源
+https://ilook.epg.one/EDTZN7ANS84N86
+# 飞扬源
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/bf5e9607ff407fcdd71f63928ea5bc79.txt
+# 4GTV(免梯子)1080p
+http://109.244.56.3:8281/FvqFYRZFRlqRNHM/4gtv.m3u
