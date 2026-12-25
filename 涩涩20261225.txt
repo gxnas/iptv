@@ -1,0 +1,3 @@
+松视1台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/s1t.flv
+惊艳台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jyt.flv
+香蕉台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/xjt.flv
